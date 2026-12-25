@@ -303,6 +303,5 @@ The original Java for #1–#30 is never modified: the TypeScript engines re-impl
 
 ## Credits
 
-- Original assignment puzzles and Java program: *DSA Assignment No. 3* (Zia Ullah Sani).
-- Book puzzles #50–#90: Anany Levitin & Maria Levitin, *Algorithmic Puzzles*, Oxford University Press, 2011. Statements are summarized/adapted for the interactive workspace; the app's learning notes and reference implementations are original.
+- Book puzzles : Anany Levitin & Maria Levitin, *Algorithmic Puzzles*, Oxford University Press, 2011. Statements are summarized/adapted for the interactive workspace; the app's learning notes and reference implementations are original.
 - Built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide and Recharts.
