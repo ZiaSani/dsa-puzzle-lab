@@ -1,0 +1,177 @@
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource-variable/space-grotesk/index.css';
+@import '@fontsource-variable/jetbrains-mono/index.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ink-950 font-sans text-mist-100 antialiased;
+    margin: 0;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(1100px 600px at 75% -10%, rgba(200, 245, 96, 0.08), transparent 60%),
+      radial-gradient(900px 500px at -10% 25%, rgba(95, 140, 110, 0.1), transparent 65%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(200, 245, 96, 0.28);
+    color: #f6ffe0;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2b332e transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #2b332e;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid rgba(200, 245, 96, 0.7);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1400px] px-5 sm:px-7 lg:px-10;
+  }
+
+  .card {
+    @apply rounded-3xl border border-white/[0.07] bg-ink-850/85 shadow-card;
+    background-image: linear-gradient(160deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0) 42%);
+  }
+
+  .card-soft {
+    @apply rounded-2xl border border-white/[0.06] bg-white/[0.025];
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.2em] text-mist-400;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-full text-sm font-semibold transition-all duration-200 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .btn-primary {
+    @apply btn bg-acid-300 px-5 py-2.5 text-ink-950 hover:bg-acid-200 hover:shadow-acid active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply btn border border-white/10 bg-white/[0.04] px-4 py-2.5 text-mist-100 hover:border-white/20 hover:bg-white/[0.08] active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply btn px-3 py-2 text-mist-300 hover:bg-white/[0.06] hover:text-mist-100;
+  }
+
+  .icon-btn {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-mist-200 transition hover:border-white/20 hover:bg-white/[0.08] hover:text-white disabled:cursor-not-allowed disabled:opacity-35;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.035] px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-mist-300;
+  }
+
+  .input-dark {
+    @apply w-full rounded-xl border border-white/10 bg-ink-950/70 px-3.5 py-2.5 text-sm text-mist-100 placeholder:text-mist-600 transition focus:border-acid-300/50 focus:bg-ink-950 focus:outline-none;
+  }
+
+  .tab-btn {
+    @apply relative inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-mist-400 transition hover:text-mist-100;
+  }
+
+  .tab-btn-active {
+    @apply bg-white/[0.08] text-mist-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)];
+  }
+
+  .kv-label {
+    @apply font-mono text-[10px] uppercase tracking-[0.16em] text-mist-500;
+  }
+
+  .kv-value {
+    @apply font-mono text-sm text-mist-100;
+  }
+
+  .link-quiet {
+    @apply text-mist-300 underline decoration-white/20 underline-offset-4 transition hover:text-acid-200 hover:decoration-acid-300/60;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  }
+}
+
+/* Raw Java output uses a fixed 2-space indentation; preserve it exactly. */
+.java-output {
+  font-family: 'JetBrains Mono Variable', ui-monospace, monospace;
+  font-size: 12.5px;
+  line-height: 1.75;
+  white-space: pre;
+  tab-size: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,270 @@
+﻿=== DSA Assignment No. 3: Algorithmic Puzzles (1-30) ===
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 1: A Wolf, a Goat, and a Cabbage
+Minimum crossings required: 7
+  State 0: MWGC | -
+  State 1: WC | MG
+  State 2: MWC | G
+  State 3: C | MWG
+  State 4: MGC | W
+  State 5: G | MWC
+  State 6: MG | WC
+  State 7: - | MWGC
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 2: Glove Selection
+  (a) At least one matching pair: 11 gloves
+  (b) One matching pair of each color: 19 gloves
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 3: Rectangle Dissection
+Valid for all integers n > 1. Sample for n = 7:
+  Step 1: Diagonal cut -> 2 right triangles.
+  Step 2: Altitude-to-hypotenuse cut -> 3 right triangles.
+  Step 3: Altitude-to-hypotenuse cut -> 4 right triangles.
+  Step 4: Altitude-to-hypotenuse cut -> 5 right triangles.
+  Step 5: Altitude-to-hypotenuse cut -> 6 right triangles.
+  Step 6: Altitude-to-hypotenuse cut -> 7 right triangles.
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 4: Ferrying Soldiers
+  Cycle 1: 1 crossed, 24 left (trips: 4)
+  Cycle 2: 2 crossed, 23 left (trips: 8)
+  Cycle 25: 25 crossed, 0 left (trips: 100)
+Total shore-to-shore crossings (4n): 100
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 5: Row and Column Exchanges
+  Row sets preserved: false
+  Column sets preserved: false
+Answer: NO
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 6: Predicting a Finger Count
+  1000 mod 8 = 0
+  Formula:   First finger (moving from middle)
+  Simulated: First finger (moving from middle)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 7: Bridge Crossing at Night
+  Can cross in 17 minutes? YES
+  Optimal time: 17 min (greedy gives 19 min)
+  Trip 1: -> Persons(1m, 2m) [2 min]
+  Trip 2: <- Person(1m) [1 min]
+  Trip 3: -> Persons(5m, 10m) [10 min]
+  Trip 4: <- Person(2m) [2 min]
+  Trip 5: -> Persons(1m, 2m) [2 min]
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 8: Jigsaw Puzzle Assembly
+  Initial: 500 sections | Final: 1 | Minimum moves: 499
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 9: Mental Arithmetic
+  Gauss pairing: 1000 | Row method: 1000 | Direct check: 1000
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 10: A Fake Among Eight Coins
+  Fake #1 -> found #1 in 2 weighings
+  Fake #2 -> found #2 in 2 weighings
+  Fake #3 -> found #3 in 2 weighings
+  Fake #4 -> found #4 in 2 weighings
+  Fake #5 -> found #5 in 2 weighings
+  Fake #6 -> found #6 in 2 weighings
+  Fake #7 -> found #7 in 2 weighings
+  Fake #8 -> found #8 in 2 weighings
+Minimum guaranteed weighings: 2
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 11: A Stack of Fake Coins
+  Fake stack #1 -> 551g -> identified #1
+  Fake stack #2 -> 552g -> identified #2
+  Fake stack #3 -> 553g -> identified #3
+  Fake stack #4 -> 554g -> identified #4
+  Fake stack #5 -> 555g -> identified #5
+  Fake stack #6 -> 556g -> identified #6
+  Fake stack #7 -> 557g -> identified #7
+  Fake stack #8 -> 558g -> identified #8
+  Fake stack #9 -> 559g -> identified #9
+  Fake stack #10 -> 560g -> identified #10
+Minimum weighings required: 1
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 12: Questionable Tiling
+  Can tile 8x8 with dominoes and no 2x2 square? NO (proof by contradiction)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 13: Blocked Paths
+  DP Table (X = blocked):
+       1   1   1   1   1
+       1   2   3   4   5
+       1   3   X   4   9
+       1   4   4   8  17
+  Total shortest paths from A to B: 17
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 14: Chessboard Reassembly
+  Minimum pieces: 25 (four 1x1, twelve 1x2, nine 2x2)
+  Rotations: 8 border (180 deg), 4 interior 2x2 (90 deg)
+  Valid standard chessboard? YES
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 15: Tromino Tilings
+  (a) 3n x 3n for all n > 0: NO (3x3 tileable? false)
+  (b) 5n x 5n for all n > 0: NO (25 mod 3 = 1 != 0)
+  (c) 6n x 6n for all n > 0: YES (6x6 sample via 2x3 blocks):
+      1  1  2  3  3  4
+      1  2  2  3  4  4
+      5  5  6  7  7  8
+      5  6  6  7  8  8
+      9  9 10 11 11 12
+      9 10 10 11 12 12
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 16: Making Pancakes
+  n = 1 -> min time: 2 min
+  n = 2 -> min time: 2 min
+  n = 3 -> min time: 3 min
+  n = 4 -> min time: 4 min
+  n = 5 -> min time: 5 min
+  n = 7 -> min time: 7 min
+  3-pancake schedule: [P1A,P2A], [P1B,P3A], [P2B,P3B] (3 min)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 17: A King's Reach
+  n | (a) All 8 dirs | BFS | (b) Ortho only | BFS
+  1 |              8 |   8 |              4 |   4
+  2 |             25 |  25 |              9 |   9
+  3 |             49 |  49 |             16 |  16
+  4 |             81 |  81 |             25 |  25
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 18: A Corner-to-Corner Journey
+  Moves: 63 (odd) | Start color: 0 | End color: 0 | Required: 1
+  Answer: IMPOSSIBLE
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 19: Page Numbering
+  Total digits: 1578 -> Pages: 562 (verified: 1578)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 20: Maximum Sum Descent
+  DP Triangle:
+      2
+      6  7
+     13 11 10
+     19 22 17 11
+  Maximum sum: 22 | Path: [2, 4, 7, 9]
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 21: Square Dissection
+  Valid for all n >= 1 except n = 2, 3, and 5.
+  n = 2: IMPOSSIBLE
+  n = 3: IMPOSSIBLE
+  n = 4: POSSIBLE (1 side 1/2 + 3 side 1/2)
+  n = 5: IMPOSSIBLE
+  n = 6: POSSIBLE (1 side 2/3 + 5 side 1/3)
+  n = 7: POSSIBLE (dissect into 4, split 1 corner square into 4)
+  n = 9: POSSIBLE (dissect into 6, split 1 corner square into 4)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 22: Team Ordering
+  Always possible when no ties exist.
+  Sample 5-team ordering: T5 > T3 > T1 > T4 > T2
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 23: Polish National Flag Problem
+  Initial: [W, R, W, W, R, R, W, R]
+  Sorted:  [R, R, R, R, W, W, W, W] | Swaps: 3
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 24: Chessboard Colorings (n = 5 sample)
+  (a) Knight: 2 (1 if n=2, 2 if n>2)
+  (b) Bishop: 5 (column coloring)
+  (c) King:   4 (tiled 2x2 blocks)
+  (d) Rook:   5 (Latin square):
+      1  2  3  4  5
+      5  1  2  3  4
+      4  5  1  2  3
+      3  4  5  1  2
+      2  3  4  5  1
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 25: The Best Time to Be Alive
+  Sample (6 scientists): max alive = 3 during (1707, 1716)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 26: Find the Rank
+  6! = 720 | Words after TURING = 5! + 2! = 122
+  Rank of TURING: 598 (check: 598)
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 27: The Icosian Game
+  Hamilton circuit exists? YES (30 solutions)
+  Sample circuit: 0->1->2->3->4->13->12->11->10->9->8->7->6->15->16->17->18->19->14->5->0
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 28: Figure Tracing
+  Figure (a): Euler circuit
+    [1, 4, 8, 7, 11, 12, 8, 9, 5, 4, 3, 7, 6, 14, 15, 12, 13, 9, 10, 2, 1]
+  Figure (b): Euler path (odds [3, 10])
+    [3, 10, 6, 3, 7, 10, 9, 5, 2, 1, 4, 8, 11, 12, 9, 6, 2, 3, 4, 7, 11, 10]
+  Figure (c) [K4 sample]: IMPOSSIBLE (odd vertices: [1, 2, 3, 4])
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 29: Magic Square Revisited
+  Magic sum = 15 | Center = 5 | Count: 8
+  #1: [2 7 6 | 9 5 1 | 4 3 8]
+  #2: [2 9 4 | 7 5 3 | 6 1 8]
+  #3: [4 3 8 | 9 5 1 | 2 7 6]
+  #4: [4 9 2 | 3 5 7 | 8 1 6]
+  #5: [6 1 8 | 7 5 3 | 2 9 4]
+  #6: [6 7 2 | 1 5 9 | 8 3 4]
+  #7: [8 1 6 | 3 5 7 | 4 9 2]
+  #8: [8 3 4 | 1 5 9 | 6 7 2]
+
+Enter puzzle number (1-30) or 0 to exit: 
+------------------------------------------------------------
+Puzzle 30: Cutting a Stick
+  Cut 1: 100 -> (50, 50)
+  Cut 2: 50 -> (25, 25)
+  Cut 3: 25 -> (13, 12)
+  Cut 4: 13 -> (7, 6)
+  Cut 5: 7 -> (4, 3)
+  Cut 6: 4 -> (2, 2)
+  Cut 7: 2 -> (1, 1)
+  Minimum cuts for n = 100: 7 (ceil(log2(100)) = 7)
+
+Enter puzzle number (1-30) or 0 to exit: Exiting Assignment 3. Goodbye!
+Session closed cleanly.
+

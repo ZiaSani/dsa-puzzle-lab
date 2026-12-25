@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output (GitHub Actions builds this on deploy)
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local tooling / OS files
+.DS_Store
+Thumbs.db
+.vite/
+*.tsbuildinfo
+
+# The original assignment document carries personal submission details and is
+# kept in the private workspace only; the extracted Java it produced is
+# committed as reference/Assignment3Puzzles.java.
+DSA_Assignment_03_*.docx
+*.docx
+
+# Java build artifacts (the sources in reference/ are tracked)
+*.class
+reference/java-output.tmp
