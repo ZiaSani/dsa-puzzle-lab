@@ -204,6 +204,9 @@ reference/
 scripts/
   extract-java.mjs      regenerates reference/Assignment3Puzzles.java (npm run extract:java)
   deploy-pages.mjs      builds the app and publishes dist/ to the gh-pages branch (npm run deploy)
+  build-book-docx.py    builds the #50-#90 assignment Word document from the local #1-#30
+                        document template and reference/AlgorithmicPuzzlesBook.java
+                        (python scripts/build-book-docx.py; needs python-docx)
 ```
 
 ### Engine contract
@@ -293,7 +296,7 @@ The original Java for #1–#30 is never modified: the TypeScript engines re-impl
 6. **Input bounds.** Editable inputs are bounded (shown in hints/validation) so that every browser-side simulation stays fast and interactive; numeric edge cases outside those ranges are rejected with a clear message rather than freezing the UI. Some puzzles use `BigInt`/`BigInteger`-style handling in TS (`p77`) or huge counters to stay exact.
 7. **P29 is the only "Expert" puzzle**; the difficulty labels are editorial.
 8. **Progress is local.** Solved/explored state lives in `localStorage` of the current browser only; there is no account, cloud sync or sharing.
-9. **Assignment `.docx` is not committed.** The original assignment document contains personal submission details, so it is listed in `.gitignore` and kept only in the local workspace; the extracted Java it produced is committed as `reference/Assignment3Puzzles.java`.
+9. **Assignment `.docx` files are not committed.** They carry personal submission details, so `*.docx` is ignored and both the original #1–#30 document (which `scripts/build-book-docx.py` also uses as its formatting template) and the generated #50–#90 document stay in the local workspace only. The extracted Java, the authored Java reference and the generator script are committed.
 10. **GitHub Pages hosting is static.** The site is a static client-side bundle; there is no server-side component, and the first deployment of a new Pages site can take a minute or two to become reachable while GitHub provisions the certificate.
 
 ---
