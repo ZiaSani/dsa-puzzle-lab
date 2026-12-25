@@ -24,20 +24,26 @@ npm run dev        # start the Vite dev server (http://localhost:5173)
 npm run build      # type-check (tsc --noEmit) and build the production bundle into dist/
 npm run preview    # serve the production build locally (http://localhost:4173)
 npm test           # run the Vitest suite: 343 tests (118 engine + 225 book)
+npm run deploy     # build and publish dist/ to the gh-pages branch (GitHub Pages)
 ```
 
 The app is 100% client-side: no backend, no API keys, no environment variables. Progress (solved puzzles, recent activity) is saved in the browser's `localStorage`.
 
 ### Deployment (GitHub Pages)
 
-Every push to `main` is tested, built and deployed by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml):
+The live site is served by **GitHub Pages** from the **`gh-pages` branch** (branch root) at <https://ziasani.github.io/dsa-puzzle-lab/>. Publishing a new version is one command:
 
-1. install dependencies (`npm ci` on Node 22);
-2. run the unit tests (`npm test`, 343 tests);
-3. build the production bundle (`npm run build`);
-4. upload `dist/` and deploy it to GitHub Pages.
+```bash
+npm run deploy
+```
 
-`vite.config.ts` sets `base: './'`, so the same build works at a domain root and under the project-site subpath `/dsa-puzzle-lab/`. The repository's **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**; no secrets are needed (the workflow uses the built-in `GITHUB_TOKEN` with `pages: write` and `id-token: write`). The published site is <https://ziasani.github.io/dsa-puzzle-lab/>.
+`scripts/deploy-pages.mjs` then:
+
+1. runs the production build (`npm run build`);
+2. copies `dist/` plus a `.nojekyll` marker into a clean, orphan `gh-pages` commit;
+3. force-pushes that branch to `origin` (`https://github.com/ZiaSani/dsa-puzzle-lab.git`, overridable with `DEPLOY_REMOTE`).
+
+No GitHub Actions, secrets, API keys or extra packages are required — only push access to the repository (git's normal credential helper or SSH key). `vite.config.ts` sets `base: './'`, so the same build works at a domain root and under the project-site subpath `/dsa-puzzle-lab/`. In the repository settings, **Pages → Build and deployment → Source** is **Deploy from a branch → `gh-pages` → `/ (root)`**. The `main` branch holds the source; `gh-pages` holds only the built site.
 
 ---
 
@@ -196,7 +202,8 @@ reference/
   original-output.txt       baseline stdout captured from the assignment program
   AlgorithmicPuzzlesBook.java  authored reference implementation for #50-#90 (41 methods)
 scripts/
-  extract-java.mjs      regenerates reference/Assignment3Puzzles.java from the .docx (npm run extract:java)
+  extract-java.mjs      regenerates reference/Assignment3Puzzles.java (npm run extract:java)
+  deploy-pages.mjs      builds the app and publishes dist/ to the gh-pages branch (npm run deploy)
 ```
 
 ### Engine contract
