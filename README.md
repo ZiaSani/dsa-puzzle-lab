@@ -278,7 +278,8 @@ The original Java for #1–#30 is never modified: the TypeScript engines re-impl
 - **Input/edge scenarios**: P67 edit a=16, V=4 -> 2; P65 code `1101001` -> 7 questions; P66 even target -> impossible by parity and target 0 rejected; P73 Farmer-first -> evades, Rooster-first -> captured in 13 farmer moves; P84 edit `1,2` -> sorted in 1 flip and duplicate stacks rejected; P89 n=3 -> 120 moves; P90 n=5 -> 119 swaps; P76 n=12 -> 23 moves.
 - **Mobile (390 × 844)**: no horizontal overflow on Dashboard, Explorer and workspaces (P50, P89); P89 solves and unlocks on mobile.
 - **Console**: zero browser console errors in desktop and mobile runs.
-- **Subpath (GitHub Pages simulation)**: the production build was served from `/DSA-Puzzle-Lab/` and smoke-tested — app shell, favicon, stylesheet and fonts all load via relative paths, the Explorer lists 71 puzzles, P89 solves and unlocks, zero console errors. The live Pages URL is checked the same way after deployment.
+- **Subpath (GitHub Pages simulation)**: the production build was served from `/DSA-Puzzle-Lab/` and smoke-tested — app shell, favicon, stylesheet and fonts all load via relative paths, the Explorer lists 71 puzzles, P89 solves and unlocks, zero console errors.
+- **Live site**: the browser suites were also run against the deployed GitHub Pages URL <https://ziasani.github.io/dsa-puzzle-lab/> — 87/87 checks on the original-30 suite, 79/79 checks on the full 71-puzzle suite (desktop + mobile), zero console errors.
 
 ---
 
